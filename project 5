@@ -1,0 +1,55 @@
+#include <stdio.h>
+#include <conio.h>
+
+void main()
+{
+    FILE *fp;
+    char name[300];
+
+    // 1. Writing data into file
+    fp = fopen("feedback.txt", "w");
+
+    if (fp == NULL)
+    {
+        printf("File cannot be opened");
+        return;
+    }
+
+    fprintf(fp, "c programming class feedback:\nIn beginning of c classes, I learned how to print hello world\nthen i learned how to assign variables and use tokens\nlater i learned loop statements\n");
+
+    fclose(fp);
+
+    printf("Data written successfully\n");
+
+
+    // 2. Appending data into file
+    fp = fopen("feedback.txt", "a");
+
+    if (fp == NULL)
+    {
+        printf("File cannot be opened");
+        return;
+    }
+
+    fprintf(fp, "in previous trainer's classes we didnt understood programming logic\n");
+
+    fclose(fp);
+
+    printf("data appended successfully\n");
+
+    // 3. Reading data from file
+    fp = fopen("student.txt", "r");
+
+    if (fp == NULL)
+    {
+        printf("File cannot be opened");
+        return;
+    }
+
+    printf("\nFile Contents:\n");
+
+    while (fgets(name, sizeof(name), fp) != NULL)
+    {
+        printf("%s", name);
+    }
+}
