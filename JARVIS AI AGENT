@@ -1,0 +1,31 @@
+JARVIS Project Development Notes
+
+JARVIS is a personal AI assistant project which is mainly designed to help in managing everyday activities from one dashboard. The main idea is to make a smart personal workspace where we can manage tasks, routines, travel plans, productivity, reminders and voice assistant.
+
+We started with a welcome page where JARVIS greets the user with a personalized message using a JARVIS style voice assistant. It also includes a black background, welcome animations, custom cursor effects and automatically redirects to the main dashboard.
+
+The main dashboard is getting redesigned with a premium black theme and some cyan highlights. It includes navigation sections like Overview, My Tasks, Routines, Travel, Productivity and Assistant. A live digital clock with AM/PM, voice assistant and profile settings are also included.
+
+The dashboard has a cinematic hero section which shows greetings based on the time like Good morning Sir, Good afternoon Sir and Good evening Sir. It also has Initialize Assistant and View Dashboard buttons with a futuristic AI visual.
+
+The task management feature helps users to create and manage their daily tasks. It also shows pending tasks, completed tasks and upcoming deadlines so its easier to keep track of work.
+
+The routine section is used to manage daily activities and schedules. Users can check their active routines, upcoming routines and track their progress.
+
+The travel section helps in planning journeys and managing travel related information and reminders.
+
+The productivity section shows weekly productivity graphs, daily task completion, completed and pending tasks and routine progress. This helps users understand how they are managing their time.
+
+We also planned a daily briefing section which displays todays schedule, important reminders, upcoming deadlines, suggested priorities and active routines in one place.
+
+Voice assistant is one of the main features in JARVIS. It allows users to give voice commands, ask questions and interact with different dashboard features. The existing microphone and AI connection should continue working properly.
+
+A smart timer and digital clock are also included for managing time. The reminder system helps users remember tasks, deadlines, routines, travel plans and other important activities.
+
+The assistant is also designed to understand different types of commands like travelling, routines, deadlines, hobbies, emergency, time management and productivity.
+
+The login page uses a simple email based sign in system with a clean black interface and proper cursor visibility.
+
+For the overall design we are using a matte black background, white text, grey secondary text and some electric cyan highlights. Smooth transitions, background particles, hover effects, cursor animations and responsive layouts are also part of the design.
+
+The main aim of JARVIS is to create a personal command center which combines daily planning, productivity management and AI voice assistance in a single platform. We are trying to make it look professional while keeping all
